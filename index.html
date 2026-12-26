@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#071b15">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.webmanifest">
+  <title>FC BESSER – Version 0.5</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    {"imports":{"three":"./vendor/three.module.js"}}
+  </script>
+</head>
+<body>
+  <main id="game" aria-label="FC BESSER Fußballspiel">
+    <canvas id="pitch"></canvas>
+    <header class="scoreboard" aria-live="polite">
+      <div class="team"><span id="homeCrest" class="scoreCrest"></span><span id="homeName">BESSER</span> <b id="homeScore">0</b></div>
+      <div class="clock"><span id="matchTime">00:00</span><small>FREUNDSCHAFTSSPIEL</small></div>
+      <div class="team away"><b id="awayScore">0</b> <span id="awayName">GEGNER</span><span id="awayCrest" class="scoreCrest"></span></div>
+    </header>
+    <div id="careerHud" class="career-hud hidden"></div>
+    <div id="walkoutFX" class="walkout-fx" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div id="toast" class="toast" aria-live="polite"></div>
+    <button id="coachButton" class="coach-button hidden" type="button">C · TAKTIK</button>
+    <section id="coachScene" class="coach-scene hidden" role="dialog" aria-modal="true" aria-labelledby="coachTitle">
+      <div class="coach-card"><div class="coach-portrait" aria-hidden="true"><span></span></div><div class="eyebrow">VOR DEM ANPFIFF · TAKTIKBESPRECHUNG</div><h2 id="coachTitle">Der Trainer spricht</h2><p id="coachText"></p><button id="coachResume" class="primary" type="button">Zurück aufs Feld <span>→</span></button></div>
+    </section>
+    <section id="varPanel" class="var-panel hidden" role="status" aria-live="assertive"><div class="var-card"><div class="var-icon">VAR</div><div><strong>TORPRÜFUNG</strong><small>VIDEO-ASSISTENT · ABSEITS · TORLINIE</small></div><div class="var-frame"><span>▣</span><b>WIEDERHOLUNG</b></div><div id="varText" class="var-text">Die Szene wird überprüft</div><div class="var-meter"><i id="varMeterFill"></i></div></div></section>
+    <div id="shotMeter" class="shot-meter" aria-label="Schusskraft"><div class="shot-meter-fill"></div><span>SHOT POWER</span></div>
+    <div id="touchControls" class="touch-controls" aria-label="Touch-Steuerung">
+      <div id="touchStick" class="touch-stick" aria-label="Bewegungsjoystick"><div class="stick-base"><i></i></div><div id="stickKnob" class="stick-knob"></div></div>
+      <div class="touch-actions"><button id="touchSprint" class="touch-button sprint" type="button">SPRINT</button><button id="touchPass" class="touch-button pass" type="button">PASS</button><button id="touchShoot" class="touch-button shoot" type="button">SCHUSS</button></div>
+    </div>
+    <div class="controls"><span>WASD</span> Bewegen <span>SHIFT</span> Sprint <span>LEERTASTE HALTEN</span> Schusskraft <span>E</span> Pass <span>Q / TAB</span> Spieler <span>C</span> Taktik <span>R</span> Neustart</div>
+    <button id="pauseButton" class="pause" aria-label="Menü öffnen">Ⅱ</button>
+    <section id="menu" class="overlay">
+      <div class="panel">
+        <div class="eyebrow">DEIN SPIEL. DEIN STADION.</div>
+        <h1>FC <em>BESSER</em></h1>
+        <p id="menuDescription">Einfach rausgehen und Fußball spielen.</p>
+        <div class="mode-picks" role="group" aria-label="Spielmodus">
+          <button type="button" class="mode-choice active" data-mode="match">Freundschaftsspiel</button>
+          <button type="button" class="mode-choice" data-mode="career">Spielerkarriere</button>
+        </div>
+        <div class="club-picks">
+          <label>HEIM <select id="homeTeamSelect" aria-label="Heimmannschaft"></select></label>
+          <label>AUSWÄRTS <select id="awayTeamSelect" aria-label="Auswärtsmannschaft"></select></label>
+        </div>
+        <label id="careerPlayerWrap" class="career-player-wrap">DEIN SPIELER
+          <select id="careerPlayerSelect" aria-label="Karrierespieler"></select>
+        </label>
+        <div id="careerSummary" class="career-summary" aria-live="polite"></div>
+        <div class="team-previews">
+          <article id="homePreview" class="team-preview"></article>
+          <article id="awayPreview" class="team-preview"></article>
+        </div>
+        <button id="startButton" class="primary">Anpfiff <span>→</span></button>
+        <details>
+          <summary>Einstellungen & Steuerung</summary>
+          <div class="settings">
+            <label for="difficulty">Gegner</label>
+            <select id="difficulty"><option value="beginner">Anfänger</option><option value="easy">Leicht</option><option value="noob">Noob</option><option value="medium" selected>Mittel</option><option value="hard">Schwer</option></select>
+            <p><b>W A S D</b> laufen · <b>Shift</b> sprinten<br><b>Leertaste</b> schießen · <b>E</b> passen<br><b>Q / Tab</b> Mitspieler wechseln · <b>C</b> Taktikgespräch</p>
+            <label class="sound"><input id="soundToggle" type="checkbox" checked> Spielgeräusche</label>
+          </div>
+        </details>
+        <div class="version">VERSION 0.5 <span>·</span> LOKALES BROWSERGAME</div>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="game.js"></script>
+</body>
+</html>

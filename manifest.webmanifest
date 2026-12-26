@@ -1,0 +1,15 @@
+{
+  "name": "FC BESSER – Fußball",
+  "short_name": "FC BESSER",
+  "description": "FC BESSER Fußballspiel",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#071b15",
+  "theme_color": "#071b15",
+  "icons": [
+    { "src": "./app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
