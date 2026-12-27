@@ -17,9 +17,11 @@ Die Auswahl enthält 1.359 Vereinsnamen aus 80 erfassten Liga-Wettbewerben und 6
 
 Die offenen Spielplan-Daten bilden nicht jede Liga weltweit vollständig ab. Je Wettbewerb wird die jüngste gefundene Saison ab 2024 verwendet. Die 11er-Kader, Spielernamen, Wappen, Trikotfarben und Trikotmuster sind Demo-Daten und keine offiziellen Kader oder Vereinsgrafiken. Die Spielfiguren haben prozedural erzeugte Gesichter, unterschiedliche Größen, Haut- und Haarfarben, Ausrüstung sowie Lauf-, Sprint-, Schuss-, Einwurf- und variable Torjubelanimationen. Es sind stilisierte 3D-Modelle und keine fotorealistischen Abbilder realer Spieler.
 
+Im Ligamodus werden gleiche Wettbewerbsnamen über vorhandene Saisons zusammengefasst und doppelte Vereinsnamen entfernt. Die lokale Tabelle kann dadurch Daten aus mehr als einer Saison enthalten.
+
 ## Spielmodi und Steuerung
 
-Im Freundschaftsspiel wählst du zwei Vereine. In der Spielerkarriere wählst du zusätzlich einen Feldspieler; Einsätze, Tore, Spielzeit und Erfahrung werden lokal im Browser gespeichert. Mit **Q** oder **Tab** wechselst du den gesteuerten Feldspieler. Die fünf KI-Stufen heißen Anfänger, Leicht, Noob, Mittel und Schwer.
+Im Freundschaftsspiel wählst du zwei Vereine. In der Spielerkarriere wählst du zusätzlich einen Feldspieler; Einsätze, Tore, Spielzeit und Erfahrung werden lokal im Browser gespeichert. Im Modus **Liga** wählst du einen Verein; die Gegner kommen aus demselben Wettbewerb. Nach dem Spiel pausierst du mit **Esc** und drückst **Spieltag beenden & Ergebnis speichern**. Die Tabelle und absolvierten Spieltage bleiben lokal im Browser gespeichert. Für weitere Spiele wählst du „Nächster Spieltag“. Nicht gespielte Partien eines Spieltags werden simuliert. Mit **Q** oder **Tab** wechselst du den gesteuerten Feldspieler. Die fünf KI-Stufen heißen Anfänger, Leicht, Noob, Mittel und Schwer.
 
 - **C** oder **Taktik** öffnet ein pausierbares Gespräch mit dem Trainer.
 - Vor dem Anstoß laufen beide Teams ein; die Tribüne zeigt eine Vereins-Choreo und einfache Pyro-Effekte.

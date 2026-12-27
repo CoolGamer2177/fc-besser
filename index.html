@@ -46,6 +46,7 @@
         <div class="mode-picks" role="group" aria-label="Spielmodus">
           <button type="button" class="mode-choice active" data-mode="match">Freundschaftsspiel</button>
           <button type="button" class="mode-choice" data-mode="career">Spielerkarriere</button>
+          <button type="button" class="mode-choice" data-mode="league">Liga</button>
         </div>
         <div class="club-picks">
           <label>HEIM <select id="homeTeamSelect" aria-label="Heimmannschaft"></select></label>
@@ -55,11 +56,13 @@
           <select id="careerPlayerSelect" aria-label="Karrierespieler"></select>
         </label>
         <div id="careerSummary" class="career-summary" aria-live="polite"></div>
+        <div id="leagueSummary" class="league-summary hidden" aria-live="polite"></div>
         <div class="team-previews">
           <article id="homePreview" class="team-preview"></article>
           <article id="awayPreview" class="team-preview"></article>
         </div>
         <button id="startButton" class="primary">Anpfiff <span>→</span></button>
+        <button id="leagueFinishButton" class="primary league-finish hidden" type="button">Spieltag beenden & Ergebnis speichern <span>✓</span></button>
         <details>
           <summary>Einstellungen & Steuerung</summary>
           <div class="settings">
@@ -69,7 +72,7 @@
             <label class="sound"><input id="soundToggle" type="checkbox" checked> Spielgeräusche</label>
           </div>
         </details>
-        <div class="version">VERSION 0.5 <span>·</span> LOKALES BROWSERGAME</div>
+        <div class="version">VERSION 0.6 <span>·</span> LOKALES BROWSERGAME</div>
       </div>
     </section>
   </main>
