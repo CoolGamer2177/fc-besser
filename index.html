@@ -7,7 +7,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <link rel="manifest" href="manifest.webmanifest">
-  <title>FC BESSER – Version 0.7</title>
+  <title>FC BESSER – Version 0.8</title>
   <link rel="stylesheet" href="style.css">
   <script type="importmap">
     {"imports":{"three":"./vendor/three.module.js"}}
@@ -47,6 +47,7 @@
           <button type="button" class="mode-choice active" data-mode="match">Freundschaftsspiel</button>
           <button type="button" class="mode-choice" data-mode="career">Spielerkarriere</button>
           <button type="button" class="mode-choice" data-mode="league">Liga</button>
+          <button type="button" class="mode-choice" data-mode="tournament">Turniere</button>
         </div>
         <div class="club-picks">
           <label>HEIM <select id="homeTeamSelect" aria-label="Heimmannschaft"></select></label>
@@ -57,6 +58,11 @@
         </label>
         <div id="careerSummary" class="career-summary" aria-live="polite"></div>
         <div id="leagueSummary" class="league-summary hidden" aria-live="polite"></div>
+        <div id="leagueSetup" class="league-setup hidden">
+          <label for="leagueStartPoint">LIGA-STARTPUNKT</label>
+          <select id="leagueStartPoint"><option value="preseason">Neue Saison · mit 2 Vorbereitungsspielen</option><option value="after-first">Nach dem 1. Spieltag</option></select>
+          <button id="leagueNewSeasonButton" type="button">Saison neu starten</button>
+        </div>
         <div class="team-previews">
           <article id="homePreview" class="team-preview"></article>
           <article id="awayPreview" class="team-preview"></article>
@@ -72,7 +78,7 @@
             <label class="sound"><input id="soundToggle" type="checkbox" checked> Spielgeräusche</label>
           </div>
         </details>
-        <div class="version">VERSION 0.7 <span>·</span> LOKALES BROWSERGAME</div>
+        <div class="version">VERSION 0.8 <span>·</span> LOKALES BROWSERGAME</div>
       </div>
     </section>
   </main>

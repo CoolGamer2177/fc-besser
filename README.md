@@ -21,7 +21,7 @@ Für die deutsche 3. Liga enthält der Ligamodus alle 20 vom DFB bestätigten Ve
 
 ## Spielmodi und Steuerung
 
-Im Freundschaftsspiel wählst du zwei Vereine. In der Spielerkarriere wählst du zusätzlich einen Feldspieler; Einsätze, Tore, Spielzeit und Erfahrung werden lokal im Browser gespeichert. Im Modus **Liga** wählst du einen Verein; die Gegner kommen aus demselben Wettbewerb. Nach dem Spiel pausierst du mit **Esc** und drückst **Spieltag beenden & Ergebnis speichern**. Die Tabelle und absolvierten Spieltage bleiben lokal im Browser gespeichert. Für weitere Spiele wählst du „Nächster Spieltag“. Nicht gespielte Partien eines Spieltags werden simuliert. Mit **Q** oder **Tab** wechselst du den gesteuerten Feldspieler. Die fünf KI-Stufen heißen Anfänger, Leicht, Noob, Mittel und Schwer.
+Im Freundschaftsspiel wählst du zwei Vereine. In der Spielerkarriere wählst du zusätzlich einen Feldspieler; Einsätze, Tore, Spielzeit und Erfahrung werden lokal im Browser gespeichert. Im Modus **Liga** wählst du einen Verein und einen Saisonstart: zwei Vorbereitungsspiele vor einer neuen Saison oder Einstieg nach dem simulierten ersten Spieltag. Nach dem Spiel pausierst du mit **Esc** und speicherst es über die Ergebnis-Schaltfläche. Die Tabelle und absolvierten Spieltage bleiben lokal im Browser gespeichert; andere Spiele des Spieltags werden simuliert. **Turniere** spielt du als K.-o.-Pokal mit Viertelfinale, Halbfinale und Finale. Mit **Q** oder **Tab** wechselst du den gesteuerten Feldspieler. Die fünf KI-Stufen heißen Anfänger, Leicht, Noob, Mittel und Schwer.
 
 - **C** oder **Taktik** öffnet ein pausierbares Gespräch mit dem Trainer.
 - Vor dem Anstoß laufen beide Teams ein; die Tribüne zeigt eine Vereins-Choreo und einfache Pyro-Effekte.
