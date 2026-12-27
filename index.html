@@ -7,7 +7,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <link rel="manifest" href="manifest.webmanifest">
-  <title>FC BESSER – Version 0.8</title>
+  <title>FC BESSER – Version 0.9</title>
   <link rel="stylesheet" href="style.css">
   <script type="importmap">
     {"imports":{"three":"./vendor/three.module.js"}}
@@ -63,6 +63,12 @@
           <select id="leagueStartPoint"><option value="preseason">Neue Saison · mit 2 Vorbereitungsspielen</option><option value="after-first">Nach dem 1. Spieltag</option></select>
           <button id="leagueNewSeasonButton" type="button">Saison neu starten</button>
         </div>
+        <div id="tournamentSetup" class="tournament-setup hidden">
+          <label for="tournamentTypeSelect">WETTBEWERB</label>
+          <select id="tournamentTypeSelect"><option value="dfb">DFB-Pokal · 32 Vereine</option><option value="worldcup">Weltmeisterschaft · 32 Nationen</option><option value="euro">Europameisterschaft · 16er-K.-o.-Phase</option><option value="champions">Champions League · 16 Vereine</option></select>
+          <label id="tournamentNationWrap" class="hidden" for="tournamentNationSelect">NATIONALTEAM</label>
+          <select id="tournamentNationSelect" class="hidden" aria-label="Nationalmannschaft"></select>
+        </div>
         <div class="team-previews">
           <article id="homePreview" class="team-preview"></article>
           <article id="awayPreview" class="team-preview"></article>
@@ -78,7 +84,7 @@
             <label class="sound"><input id="soundToggle" type="checkbox" checked> Spielgeräusche</label>
           </div>
         </details>
-        <div class="version">VERSION 0.8 <span>·</span> LOKALES BROWSERGAME</div>
+        <div class="version">VERSION 0.9 <span>·</span> LOKALES BROWSERGAME</div>
       </div>
     </section>
   </main>
