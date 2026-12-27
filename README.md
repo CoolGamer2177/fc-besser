@@ -1,4 +1,4 @@
-# FC BESSER – Version 0.5
+# FC BESSER – Version 0.7
 
 Ein lokales 3D-Fußballspiel mit Three.js. Spielfeld, Stadion, Wappen, Trikots, Spieler und Ball werden im Browser aus einfachen 3D-Modellen erzeugt.
 
@@ -13,11 +13,11 @@ Three.js und die Vereinsdatei liegen im Projekt. Während des Spiels werden kein
 
 ## Teams und Spieler
 
-Die Auswahl enthält 1.359 Vereinsnamen aus 80 erfassten Liga-Wettbewerben und 66 Ländern. Die Datenquellen umfassen mehrere Ligen je Land, auch untere Spielklassen. Land, Wettbewerb und Daten-Saison werden in der Auswahl angezeigt. Hansa Rostock ist als zusätzlicher Verein der 3. Liga 2026/27 enthalten.
+Die Auswahl enthält 1.378 Vereinsnamen aus 80 erfassten Liga-Wettbewerben und 66 Ländern. Die Datenquellen umfassen mehrere Ligen je Land, auch untere Spielklassen. Land, Wettbewerb und Daten-Saison werden in der Auswahl angezeigt. Die deutsche 3. Liga 2026/27 ist mit allen 20 Vereinen enthalten.
 
 Die offenen Spielplan-Daten bilden nicht jede Liga weltweit vollständig ab. Je Wettbewerb wird die jüngste gefundene Saison ab 2024 verwendet. Die 11er-Kader, Spielernamen, Wappen, Trikotfarben und Trikotmuster sind Demo-Daten und keine offiziellen Kader oder Vereinsgrafiken. Die Spielfiguren haben prozedural erzeugte Gesichter, unterschiedliche Größen, Haut- und Haarfarben, Ausrüstung sowie Lauf-, Sprint-, Schuss-, Einwurf- und variable Torjubelanimationen. Es sind stilisierte 3D-Modelle und keine fotorealistischen Abbilder realer Spieler.
 
-Im Ligamodus werden gleiche Wettbewerbsnamen über vorhandene Saisons zusammengefasst und doppelte Vereinsnamen entfernt. Die lokale Tabelle kann dadurch Daten aus mehr als einer Saison enthalten.
+Für die deutsche 3. Liga enthält der Ligamodus alle 20 vom DFB bestätigten Vereine der Saison 2026/27. Bei Wettbewerben mit unvollständigen lokalen Daten werden gleiche Wettbewerbsnamen über vorhandene Saisons zusammengefasst und doppelte Vereinsnamen entfernt; solche Tabellen können Saisons mischen.
 
 ## Spielmodi und Steuerung
 
