@@ -22,6 +22,8 @@
       <div class="team away"><b id="awayScore">0</b> <span id="awayName">GEGNER</span><span id="awayCrest" class="scoreCrest"></span></div>
     </header>
     <div id="careerHud" class="career-hud hidden"></div>
+    <div id="playerNameplate" class="player-nameplate hidden" aria-live="polite"></div>
+    <div id="chantBanner" class="chant-banner hidden" aria-live="polite"></div>
     <div id="walkoutFX" class="walkout-fx" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
     <div id="toast" class="toast" aria-live="polite"></div>
     <button id="coachButton" class="coach-button hidden" type="button">C · TAKTIK</button>
@@ -32,9 +34,9 @@
     <div id="shotMeter" class="shot-meter" aria-label="Schusskraft"><div class="shot-meter-fill"></div><span>SHOT POWER</span></div>
     <div id="touchControls" class="touch-controls" aria-label="Touch-Steuerung">
       <div id="touchStick" class="touch-stick" aria-label="Bewegungsjoystick"><div class="stick-base"><i></i></div><div id="stickKnob" class="stick-knob"></div></div>
-      <div class="touch-actions"><button id="touchSprint" class="touch-button sprint" type="button">SPRINT</button><button id="touchPass" class="touch-button pass" type="button">PASS</button><button id="touchShoot" class="touch-button shoot" type="button">SCHUSS</button></div>
+      <div class="touch-actions"><button id="touchSprint" class="touch-button sprint" type="button">SPRINT</button><button id="touchSkill" class="touch-button skill" type="button">SKILL</button><button id="touchThrough" class="touch-button through" type="button">STEIL</button><button id="touchLob" class="touch-button lob" type="button">HOCH</button><button id="touchPass" class="touch-button pass" type="button">PASS</button><button id="touchShoot" class="touch-button shoot" type="button">SCHUSS</button></div>
     </div>
-    <div class="controls"><span>WASD</span> Bewegen <span>SHIFT</span> Sprint <span>LEERTASTE HALTEN</span> Schusskraft <span>E</span> Pass <span>Q / TAB</span> Spieler <span>C</span> Taktik <span>R</span> Neustart</div>
+    <div class="controls"><span>WASD</span> Bewegen <span>SHIFT</span> Sprint <span>LEERTASTE HALTEN</span> Schusskraft <span>E</span> Pass / Einwurf <span>G</span> Steilpass <span>H</span> Hoher Steilpass <span>F</span> Skill <span>Q / TAB</span> Spieler <span>C</span> Taktik <span>R</span> Neustart</div>
     <button id="pauseButton" class="pause" aria-label="Menü öffnen">Ⅱ</button>
     <section id="menu" class="overlay">
       <div class="panel">
@@ -63,7 +65,7 @@
           <div class="settings">
             <label for="difficulty">Gegner</label>
             <select id="difficulty"><option value="beginner">Anfänger</option><option value="easy">Leicht</option><option value="noob">Noob</option><option value="medium" selected>Mittel</option><option value="hard">Schwer</option></select>
-            <p><b>W A S D</b> laufen · <b>Shift</b> sprinten<br><b>Leertaste</b> schießen · <b>E</b> passen<br><b>Q / Tab</b> Mitspieler wechseln · <b>C</b> Taktikgespräch</p>
+            <p><b>W A S D</b> laufen · <b>Shift</b> sprinten<br><b>Leertaste</b> schießen · <b>E</b> passen / einwerfen<br><b>G</b> Steilpass · <b>H</b> hoher Steilpass · <b>F</b> Skill<br><b>Q / Tab</b> Mitspieler wechseln · <b>C</b> Taktikgespräch</p>
             <label class="sound"><input id="soundToggle" type="checkbox" checked> Spielgeräusche</label>
           </div>
         </details>

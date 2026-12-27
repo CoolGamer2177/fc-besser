@@ -1,4 +1,4 @@
-const CACHE='fc-besser-v06-shell';
+const CACHE='fc-besser-v08-shell';
 const FILES=['./','./index.html','./style.css','./game.js','./clubs.json','./manifest.webmanifest','./app-icon.svg','./vendor/three.module.js'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
